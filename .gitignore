@@ -1,0 +1,9 @@
+﻿# 构建产物
+out/
+dist/
+tests/*.exe
+# 运行/缓存
+*.cache
+settings.json
+.screenshots/
+cd/
