@@ -1,0 +1,12 @@
+{
+  "Id": "ADOFAI.HumanMacro",
+  "DisplayName": "Human Macro (拟真宏)",
+  "Author": "gunmuqianxia",
+  "Version": "0.7.4",
+  "ManagerVersion": "0.27.0",
+  "GameVersion": "3.4.0",
+  "Requirements": [],
+  "AssemblyName": "ADOFAI.HumanMacro.dll",
+  "EntryMethod": "HumanMacro.Main.Load",
+  "IsCheat": true
+}
